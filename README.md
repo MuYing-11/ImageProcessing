@@ -31,9 +31,6 @@ jupyter notebook
 
 4.  Ouvrez `ImageProcessing.ipynb` et exécutez les cellules séquentiellement.
 
-## Auteur
+## Remarque
 
 Ce travail a été réalisé dans le cadre du module "Traitement d'images" (Semestre 2, RT4).
-=======
-# ImageProcessing
->>>>>>> bf72c86b513e4e8ee330cf9694a11615eaee720c
