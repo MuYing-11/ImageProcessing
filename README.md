@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 # Introduction au Traitement d'Images avec OpenCV
 
 Ce projet contient un notebook Jupyter (`ImageProcessing.ipynb`) illustrant les bases du traitement d'images en Python à l'aide des bibliothèques **OpenCV**, **NumPy** et **Matplotlib**.
@@ -33,3 +34,6 @@ jupyter notebook
 ## Auteur
 
 Ce travail a été réalisé dans le cadre du module "Traitement d'images" (Semestre 2, RT4).
+=======
+# ImageProcessing
+>>>>>>> bf72c86b513e4e8ee330cf9694a11615eaee720c
